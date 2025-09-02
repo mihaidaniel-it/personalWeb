@@ -10,17 +10,25 @@
 body {
     font-family: "Roboto", sans-serif;
     font-family: 400;
+    height: 10000px;
 }
 
-img, svg {
+img,
+svg {
     max-width: 100%;
 }
 
-label, input, button, a, select, option {
+label,
+input,
+button,
+a,
+select,
+option {
     font-family: "Roboto", sans-serif;
 }
 
-button, a {
+button,
+a {
     cursor: pointer;
     font-family: "Roboto", sans-serif;
 }

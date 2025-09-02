@@ -1,0 +1,46 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 50px;
+    border-bottom: .5px solid grey;
+    position: sticky;
+}
+
+header h1 {
+    font-size: 23px;
+    color: #0A0A0A;
+}
+
+header nav {
+    margin-top: 3px;
+}
+
+header nav a {
+    margin: 0 20px;
+    text-decoration: none;
+    color: #0A0A0A;
+    font-size: 17px;
+    transition: border-bottom 2s ease-in-out;
+}
+
+header nav a:hover {
+    border-bottom: 1px solid #0A0A0A;
+}
+
+header .conection {
+    margin-top: 3px;
+}
+
+header .conection a {
+    color: white;
+    font-size: 15px;
+    text-decoration: none;
+    background-color: #00A6F4;
+    padding: 7px 20px;
+    border-radius: 8px;
+    transition: background-color .7s ease-in;
+}
+
+header .conection a:hover {
+    background-color: #038bc9;
+}
